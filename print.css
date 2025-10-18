@@ -1,0 +1,11 @@
+@page
+{
+ size: "58";
+ margin:0;
+
+}
+
+#print-btn{
+    display : none;
+    visibility: none;
+}
