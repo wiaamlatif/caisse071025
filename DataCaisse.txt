@@ -1,0 +1,32 @@
+MySQL Port (optional)
+3306
+
+MySQL Password: 
+Gcw8YCIVx00eqx
+
+MySQL Username:
+if0_40174121
+
+MySQL Hostname
+sql100.infinityfree.com
+
+MySQL Database Name
+if0_40174121_XXX
+
+<?php
+
+$servername = "sql100.infinityfree.com";
+$username = "if0_40174121";
+$password = "Gcw8YCIVx00eqx";
+$dbname = "if0_40174121_caisse0525";
+
+// Create connection
+$conn = new mysqli($servername, $username, $password, $dbname);
+
+$sql = "SELECT * FROM users";
+        
+$result = mysqli_query($conn, $sql);
+            
+$listUsers = mysqli_fetch_all($result, MYSQLI_ASSOC);   
+
+?>
